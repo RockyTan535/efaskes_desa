@@ -1,0 +1,54 @@
+/*
+ * E-Faskes Desa: the few styles that Bootstrap and AdminLTE do not provide.
+ * Loaded after them by the panel layout, the public layout and the register page.
+ */
+
+/* Widths for small form controls and table headings */
+.lebar-70  { width: 70px; }
+.lebar-80  { width: 80px; }
+.lebar-90  { width: 90px; }
+.lebar-120 { width: 120px; }
+.lebar-150 { width: 150px; }
+.lebar-170 { width: 170px; }
+
+/* Round or square pictures that keep their shape */
+.foto-25  { width: 25px;  height: 25px;  object-fit: cover; }
+.foto-48  { width: 48px;  height: 48px;  object-fit: cover; }
+.foto-90  { width: 90px;  height: 90px;  object-fit: cover; }
+.foto-110 { width: 110px; height: 110px; object-fit: cover; }
+
+/* Catalog pictures */
+.foto-kartu  { height: 160px;     object-fit: cover; }
+.foto-detail { max-height: 360px; object-fit: cover; }
+
+
+/* Feedback form: the parts that depend on the chosen type start hidden; the script shows them */
+.blok-ulasan,
+.blok-keluhan,
+.blok-pesan { display: none; }
+
+/* Error pages */
+.layar-penuh { min-height: 100vh; }
+
+/* Equipment thumbnail in the equipment list */
+.foto-50 { width: 50px; height: 50px; object-fit: cover; }
+
+/* ---- Added: avatars, auth pages, sidebar user ---- */
+
+/* Rounded pictures also on pages that do not load AdminLTE (the public layout for Warga) */
+.img-circle { border-radius: 50%; }
+
+/*
+ * Login and register: AdminLTE fixes these pages at height:100vh and centres the content.
+ * A tall form then overflows upwards and the browser cannot scroll to it. Let the page grow instead.
+ */
+.login-page,
+.register-page { height: auto; min-height: 100vh; padding: 1.5rem 0; }
+
+/* Register box: wide enough for two columns, so the form stays short */
+.register-lebar { width: 720px; max-width: 94%; }
+.register-card-body .form-group { margin-bottom: .65rem; }
+.register-card-body label { margin-bottom: .2rem; font-size: .85rem; font-weight: 600; }
+
+/* Sidebar account block */
+.user-panel .image img.foto-sidebar { width: 2.1rem; height: 2.1rem; object-fit: cover; }
